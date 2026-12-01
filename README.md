@@ -30,8 +30,8 @@ Overall score: **3.2 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (0/10) — 1 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Code-Review** (3/10) — Found 3/10 approved changesets -- score normalized to 3
+- **Maintained** (0/10) — 1 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 53,491 · **Forks**: 1,775 · **Open issues**: 425 · **Contributors**: 79
+- **Stars**: 53,502 · **Forks**: 1,779 · **Open issues**: 425 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 195 · **Open PRs**: 106 · **Closed issues**: 218 · **Open issues**: 207 · **Commits**: 893
+- **Releases**: 47 · **Merged PRs**: 195 · **Open PRs**: 107 · **Closed issues**: 218 · **Open issues**: 207 · **Commits**: 893
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 4 | 0 | 2 | 1 |
-| last60d | 2026-10-01 | 0 | 0 | 8 | 0 | 6 | 1 |
-| 90d | 2026-09-01 | 0 | 0 | 12 | 1 | 8 | 1 |
-| last180d | 2026-06-03 | 0 | 0 | 27 | 1 | 15 | 1 |
-| 360d | 2025-12-05 | 4 | 5 | 53 | 7 | 35 | 12 |
-| last720d | 2024-12-10 | 5 | 9 | 84 | 26 | 70 | 42 |
+| 30d | 2026-11-01 | 0 | 0 | 5 | 0 | 2 | 1 |
+| last60d | 2026-10-02 | 0 | 0 | 9 | 0 | 5 | 1 |
+| 90d | 2026-09-02 | 0 | 0 | 13 | 1 | 8 | 1 |
+| last180d | 2026-06-04 | 0 | 0 | 26 | 1 | 15 | 1 |
+| 360d | 2025-12-06 | 4 | 5 | 54 | 7 | 35 | 12 |
+| last720d | 2024-12-11 | 5 | 9 | 85 | 26 | 69 | 42 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for lazydocker lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:24:48Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:18:06Z._
