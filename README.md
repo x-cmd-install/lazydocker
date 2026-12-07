@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 53,572 · **Forks**: 1,794 · **Open issues**: 425 · **Contributors**: 79
+- **Stars**: 53,597 · **Forks**: 1,794 · **Open issues**: 426 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 195 · **Open PRs**: 110 · **Closed issues**: 218 · **Open issues**: 207 · **Commits**: 893
+- **Releases**: 47 · **Merged PRs**: 195 · **Open PRs**: 110 · **Closed issues**: 218 · **Open issues**: 208 · **Commits**: 893
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 8 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 13 | 0 | 4 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 15 | 0 | 8 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 30 | 1 | 15 | 0 |
-| 360d | 2025-12-11 | 4 | 5 | 57 | 6 | 34 | 0 |
-| last720d | 2024-12-16 | 5 | 9 | 88 | 26 | 69 | 42 |
+| 30d | 2026-11-07 | 0 | 0 | 8 | 0 | 2 | 1 |
+| last60d | 2026-10-08 | 0 | 0 | 13 | 0 | 5 | 1 |
+| 90d | 2026-09-08 | 0 | 0 | 15 | 0 | 8 | 1 |
+| last180d | 2026-06-10 | 0 | 0 | 30 | 1 | 16 | 1 |
+| 360d | 2025-12-12 | 4 | 5 | 57 | 6 | 35 | 12 |
+| last720d | 2024-12-17 | 5 | 9 | 88 | 26 | 70 | 42 |
 
 ## Release assets
 
@@ -82,6 +82,18 @@ Lowest-scoring checks:
 | [lazydocker_0.25.2_Windows_x86.zip](https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Windows_x86.zip) | 4.6 MiB | `native/win/x64` |
 | [lazydocker_0.25.2_Windows_x86_64.zip](https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Windows_x86_64.zip) | 4.8 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **60** distros on [repology.org](https://repology.org/project/lazydocker). **26** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.25.2` | ✅ latest |
+| Homebrew | `0.25.2` | ✅ latest |
+| Nix unstable | `0.25.2` | ✅ latest |
+| Void | `0.25.2` | ✅ latest |
+| Alpine edge | `0.25.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for lazydocker lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lazydocker` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +103,4 @@ Install metadata for lazydocker lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:22:20Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:35:49Z._
