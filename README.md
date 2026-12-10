@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 53,617 · **Forks**: 1,799 · **Open issues**: 426 · **Contributors**: 79
+- **Stars**: 53,623 · **Forks**: 1,800 · **Open issues**: 426 · **Contributors**: 79
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 10 | 0 | 2 | 1 |
-| last60d | 2026-10-10 | 0 | 0 | 15 | 0 | 4 | 1 |
-| 90d | 2026-09-10 | 0 | 0 | 17 | 0 | 8 | 1 |
-| last180d | 2026-06-12 | 0 | 0 | 32 | 1 | 16 | 1 |
-| 360d | 2025-12-14 | 4 | 5 | 59 | 6 | 35 | 12 |
-| last720d | 2024-12-19 | 5 | 9 | 90 | 26 | 69 | 42 |
+| 30d | 2026-11-10 | 0 | 0 | 10 | 0 | 2 | 1 |
+| last60d | 2026-10-11 | 0 | 0 | 15 | 0 | 4 | 1 |
+| 90d | 2026-09-11 | 0 | 0 | 17 | 0 | 8 | 1 |
+| last180d | 2026-06-13 | 0 | 0 | 32 | 1 | 16 | 1 |
+| 360d | 2025-12-15 | 4 | 5 | 58 | 6 | 35 | 12 |
+| last720d | 2024-12-20 | 5 | 9 | 90 | 26 | 69 | 42 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for lazydocker lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:14:29Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:06:52Z._
