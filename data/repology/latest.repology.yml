@@ -1,3 +1,41 @@
+- repo: wakemeops
+  subrepo: devops
+  binname: lazydocker
+  visiblename: lazydocker
+  version: 0.19.0
+  origversion: 0.19.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: lazydocker
+  visiblename: lazydocker
+  version: 0.18.1
+  origversion: 0.18.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: lazydocker
+  binname: lazydocker
+  visiblename: lazydocker
+  version: 0.25.2
+  origversion: 0.25.2-1
+  status: newest
+  summary: A simple terminal UI for docker and docker-compose, written in Go with the gocui library.
+  licenses:
+    - MIT
+- repo: wakemeops
+  subrepo: devops
+  binname: lazydocker
+  visiblename: lazydocker
+  version: 0.21.0
+  origversion: 0.21.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alpine_3_18
   subrepo: community
   srcname: lazydocker
@@ -89,6 +127,15 @@
     - thomas@tuxpeople.org
   licenses:
     - MIT
+- repo: wakemeops
+  subrepo: devops
+  binname: lazydocker
+  visiblename: lazydocker
+  version: 0.20.0
+  origversion: 0.20.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alpine_3_25
   subrepo: community
   srcname: lazydocker
@@ -200,7 +247,7 @@
   binname: lazydocker
   visiblename: sysutils/lazydocker
   version: 0.25.2
-  origversion: 0.25.2_2
+  origversion: 0.25.2_3
   status: newest
   summary: Terminal UI for both docker and docker-compose
   maintainers:
@@ -352,17 +399,6 @@
   licenses:
     - MIT
 - repo: manjaro_testing
-  subrepo: extra
-  srcname: lazydocker
-  binname: lazydocker
-  visiblename: lazydocker
-  version: 0.25.2
-  origversion: 0.25.2-1
-  status: newest
-  summary: A simple terminal UI for docker and docker-compose, written in Go with the gocui library.
-  licenses:
-    - MIT
-- repo: manjaro_unstable
   subrepo: extra
   srcname: lazydocker
   binname: lazydocker
@@ -630,42 +666,6 @@
   visiblename: lazydocker
   version: 0.21.1
   origversion: 0.21.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: lazydocker
-  visiblename: lazydocker
-  version: 0.21.0
-  origversion: 0.21.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: lazydocker
-  visiblename: lazydocker
-  version: 0.20.0
-  origversion: 0.20.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: lazydocker
-  visiblename: lazydocker
-  version: 0.19.0
-  origversion: 0.19.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: lazydocker
-  visiblename: lazydocker
-  version: 0.18.1
-  origversion: 0.18.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
