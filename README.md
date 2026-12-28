@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 53,669 · **Forks**: 1,807 · **Open issues**: 427 · **Contributors**: 79
+- **Stars**: 53,675 · **Forks**: 1,808 · **Open issues**: 430 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 195 · **Open PRs**: 119 · **Closed issues**: 218 · **Open issues**: 209 · **Commits**: 893
+- **Releases**: 47 · **Merged PRs**: 195 · **Open PRs**: 122 · **Closed issues**: 218 · **Open issues**: 212 · **Commits**: 893
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 15 | 0 | 2 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 19 | 0 | 4 | 1 |
-| 90d | 2026-09-28 | 0 | 0 | 24 | 0 | 8 | 1 |
-| last180d | 2026-06-30 | 0 | 0 | 39 | 1 | 15 | 1 |
-| 360d | 2026-01-01 | 3 | 5 | 62 | 6 | 34 | 9 |
-| last720d | 2025-01-06 | 5 | 9 | 97 | 26 | 65 | 38 |
+| 30d | 2026-11-28 | 0 | 0 | 18 | 0 | 5 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 22 | 0 | 7 | 1 |
+| 90d | 2026-09-29 | 0 | 0 | 27 | 0 | 11 | 1 |
+| last180d | 2026-07-01 | 0 | 0 | 42 | 1 | 18 | 1 |
+| 360d | 2026-01-02 | 3 | 5 | 65 | 6 | 36 | 9 |
+| last720d | 2025-01-07 | 5 | 9 | 100 | 26 | 68 | 38 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for lazydocker lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:52:55Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:50:07Z._
